@@ -4,15 +4,15 @@
 
 - 紹介ページ: https://forest1040.github.io/google-verifiable-qcc-guide/
 - PDF: https://forest1040.github.io/google-verifiable-qcc-guide/Google_Verifiable_QCC_Technical_Guide.pdf
-- 日本語・112ページ・2026年12月5日改訂
-- 公開回路の取得日: 2026年10月30日・11月4日・11月13日・12月5日
+- 日本語・116ページ・2026年12月12日改訂
+- 公開回路の取得日: 2026年10月30日・11月4日・11月13日・12月5日・12月12日
 
 invsqrt・dqi・dfthcsos の数学的背景、KickMix回路の構造、回路最適化、費用分析、再現と検証を解説します。詳細な出典・比較条件はPDF本文と付録を参照してください。
 
-## 2026年12月5日改訂
+## 2026年12月12日改訂
 
-- invsqrtの36量子ビット版と遅延位相補正、DQIの加法FFTと古典制御、dfthcsosで振幅ゼロの状態を利用するローダー合成を追補。
-- 12月5日取得の順位表と公開回路33.62344の比較、公式Verifierの再実行結果、付録Fの改訂履歴を追加。
+- DQIの分岐履歴を使った測定消去と、dfthcsosの3,220 CCX／パスのローダーを追補。
+- 公開回路33.63202と前版の比較、公式Verifierの追試、複数saltの検証条件、付録Fの改訂履歴を追加。
 
 ## 公開・更新
 
