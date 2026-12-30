@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Google Verifiable Quantum Circuit Compilationの日本語技術ガイド。KickMixの3課題 invsqrt・dqi・dfthcsos の数学的背景、回路最適化、費用と検証を123ページで解説。PDFを無料公開。">
+  <meta name="description" content="Google Verifiable Quantum Circuit Compilationの日本語技術ガイド。KickMixの3課題 invsqrt・dqi・dfthcsos の数学的背景、回路最適化、費用と検証を127ページで解説。PDFを無料公開。">
   <meta name="theme-color" content="#122c2a">
   <meta property="og:type" content="website">
   <meta property="og:title" content="KickMixの3課題を理解する | Google Verifiable QCC 技術ガイド">
-  <meta property="og:description" content="数学的背景から回路最適化、再現と検証まで。全123ページの日本語PDFを公開。">
+  <meta property="og:description" content="数学的背景から回路最適化、再現と検証まで。全127ページの日本語PDFを公開。">
   <meta property="og:url" content="https://forest1040.github.io/google-verifiable-qcc-guide/">
   <link rel="canonical" href="https://forest1040.github.io/google-verifiable-qcc-guide/">
   <title>KickMixの3課題を理解する | Google Verifiable QCC 技術ガイド</title>
@@ -27,7 +27,7 @@
         <p class="subtitle">invsqrt・dqi・dfthcsos の<br>数学的背景と回路最適化</p>
         <p class="intro">量子回路は何を計算し、どう小さくできるのか。<br>数学の基礎から公開回路の構造、費用と検証の読み方までをつなぐ、日本語の技術ガイドです。</p>
         <div class="actions"><a class="button primary" href="Google_Verifiable_QCC_Technical_Guide.pdf">PDFを読む <span aria-hidden="true">↗</span></a><a class="button secondary" href="Google_Verifiable_QCC_Technical_Guide.pdf" download>ダウンロード <span aria-hidden="true">↓</span></a></div>
-        <p class="file-info">日本語 / 全123ページ / PDF 約1.35 MiB<br>2026年12月30日改訂 · 公開回路の取得日：2026年10月30日・11月4日・11月13日・12月5日・12月12日・12月19日・12月26日・12月30日</p>
+        <p class="file-info">日本語 / 全127ページ / PDF 約1.38 MiB<br>2026年12月30日改訂 · 公開回路の取得日：2026年10月30日・11月4日・11月13日・12月5日・12月12日・12月19日・12月26日・12月30日</p>
       </div>
       <div class="book-area" aria-hidden="true">
         <div class="book">
@@ -48,10 +48,10 @@
       <dl class="revision-list">
         <div><dt>invsqrtの桁上がりと測定位相</dt><dd>到達する状態で既存のパリティを使い、桁上がりの計算を短縮する例を追加しました。値と位相を両方調べる局所検査も紹介します。</dd></div>
         <div><dt>DQIの積再利用と検証条件</dt><dd>消去直前の値を再利用する書換えと、共通の入力・マスクで復号器を比較する際の測定条件を整理しました。</dd></div>
-        <div><dt>dfthcsosのローダーと係数</dt><dd>補正マスク間で積を共有し、ローダー1パスを3,217から3,188 CCXに短縮した公開例を追補しました。公式Verifierの追試で合格を確認しました。</dd></div>
-        <div><dt>公開回路34.02963と改訂履歴</dt><dd>12月30日の順位表と公開回路の費用を掲載しました。取得時の首位38.45076に対応する回路は未特定です。</dd></div>
+        <div><dt>dfthcsosのローダーと係数</dt><dd>補正マスクの重なりを図で説明します。ローダー1パスの削減はC22からC27で7 CCX、12月26日版からの累計で29 CCXです。</dd></div>
+        <div><dt>公開スコアと検証記録</dt><dd>配布者のPublicスコア34.02963と既定saltでの計算値34.02966を区別し、付録Gに18ファイルの照合結果を収録しました。取得時の首位38.45076に対応する回路は未特定です。</dd></div>
       </dl>
-      <a class="button secondary" href="Google_Verifiable_QCC_Technical_Guide.pdf#page=118">PDFの改訂履歴を読む <span aria-hidden="true">↗</span></a>
+      <a class="button secondary" href="Google_Verifiable_QCC_Technical_Guide.pdf#page=121">PDFの改訂履歴を読む <span aria-hidden="true">↗</span></a>
     </section>
     <section class="benchmarks" aria-labelledby="benchmarks-title">
       <div class="wrap">
@@ -66,15 +66,16 @@
     <section class="contents wrap" id="contents" aria-labelledby="contents-title">
       <div class="contents-intro"><p class="eyebrow">INSIDE THE GUIDE</p><h2 id="contents-title">基礎から、<br>再現と検証まで。</h2><p>可逆論理と基本的な線形代数を出発点に、必要な符号理論と電子構造計算の定義を本文で導入します。</p><p>コンペティションの参加者や、量子回路最適化の背景を学びたい方に向けた構成です。</p></div>
       <ol class="chapters">
-        <li><a href="Google_Verifiable_QCC_Technical_Guide.pdf#page=8"><span>01</span><div><h3>KickMix と Verifier</h3><p>命令・シミュレーション・検証の範囲</p></div><small>p. 1</small></a></li>
-        <li><a href="Google_Verifiable_QCC_Technical_Guide.pdf#page=15"><span>02</span><div><h3>回路最適化の数学</h3><p>Carleman線形化・Walsh展開・Horner法・ANF</p></div><small>p. 8</small></a></li>
-        <li><a href="Google_Verifiable_QCC_Technical_Guide.pdf#page=43"><span>03</span><div><h3>KickMix 回路の最適化手法</h3><p>費用モデル・Toffoli・位相回転・量子ビット数</p></div><small>p. 36</small></a></li>
-        <li><a href="Google_Verifiable_QCC_Technical_Guide.pdf#page=60"><span>04</span><div><h3>invsqrt</h3><p>桁上がりの簡約・測定位相</p></div><small>p. 53</small></a></li>
-        <li><a href="Google_Verifiable_QCC_Technical_Guide.pdf#page=68"><span>05</span><div><h3>dqi</h3><p>Reed–Solomon復号・積の再利用・検証条件</p></div><small>p. 61</small></a></li>
-        <li><a href="Google_Verifiable_QCC_Technical_Guide.pdf#page=80"><span>06</span><div><h3>dfthcsos</h3><p>ANGLE回路・角度語・ローダー合成</p></div><small>p. 73</small></a></li>
-        <li><a href="Google_Verifiable_QCC_Technical_Guide.pdf#page=101"><span>07</span><div><h3>公開回路の評価と検証方法</h3><p>再現条件・近似誤差・結果の信頼性</p></div><small>p. 94</small></a></li>
-        <li><a href="Google_Verifiable_QCC_Technical_Guide.pdf#page=106"><span>08</span><div><h3>3課題の比較と今後の最適化課題</h3><p>公開組合せの推移・順位表との区別・研究課題</p></div><small>p. 99</small></a></li>
-        <li><a href="Google_Verifiable_QCC_Technical_Guide.pdf#page=118"><span>付録F</span><div><h3>改訂履歴</h3><p>今回の追補と前版の位置付け</p></div><small>p. 111</small></a></li>
+        <li><a href="Google_Verifiable_QCC_Technical_Guide.pdf#page=9"><span>01</span><div><h3>KickMix と Verifier</h3><p>命令・シミュレーション・検証の範囲</p></div><small>p. 1</small></a></li>
+        <li><a href="Google_Verifiable_QCC_Technical_Guide.pdf#page=16"><span>02</span><div><h3>回路最適化の数学</h3><p>Carleman線形化・Walsh展開・Horner法・ANF</p></div><small>p. 8</small></a></li>
+        <li><a href="Google_Verifiable_QCC_Technical_Guide.pdf#page=44"><span>03</span><div><h3>KickMix 回路の最適化手法</h3><p>費用モデル・Toffoli・位相回転・量子ビット数</p></div><small>p. 36</small></a></li>
+        <li><a href="Google_Verifiable_QCC_Technical_Guide.pdf#page=61"><span>04</span><div><h3>invsqrt</h3><p>桁上がりの簡約・測定位相</p></div><small>p. 53</small></a></li>
+        <li><a href="Google_Verifiable_QCC_Technical_Guide.pdf#page=70"><span>05</span><div><h3>dqi</h3><p>Reed–Solomon復号・積の再利用・検証条件</p></div><small>p. 62</small></a></li>
+        <li><a href="Google_Verifiable_QCC_Technical_Guide.pdf#page=82"><span>06</span><div><h3>dfthcsos</h3><p>ANGLE回路・角度語・ローダー合成</p></div><small>p. 74</small></a></li>
+        <li><a href="Google_Verifiable_QCC_Technical_Guide.pdf#page=104"><span>07</span><div><h3>公開回路の評価と検証方法</h3><p>再現条件・近似誤差・結果の信頼性</p></div><small>p. 96</small></a></li>
+        <li><a href="Google_Verifiable_QCC_Technical_Guide.pdf#page=109"><span>08</span><div><h3>3課題の比較と今後の最適化課題</h3><p>公開組合せの推移・順位表との区別・研究課題</p></div><small>p. 101</small></a></li>
+        <li><a href="Google_Verifiable_QCC_Technical_Guide.pdf#page=121"><span>付録F</span><div><h3>改訂履歴</h3><p>今回の追補と前版の位置付け</p></div><small>p. 113</small></a></li>
+        <li><a href="Google_Verifiable_QCC_Technical_Guide.pdf#page=123"><span>付録G</span><div><h3>公開版 V49 の検証記録</h3><p>18ファイルのSHA-256・検証条件</p></div><small>p. 115</small></a></li>
       </ol>
     </section>
     <section class="notes wrap" aria-labelledby="notes-title"><div><p class="eyebrow">READING NOTES</p><h2 id="notes-title">本書の比較・検証について</h2></div><div><p>10月30日取得版の詳細分析を残し、11月4日・13日と12月5日・12日・19日・26日・30日の公開回路と順位表の比較を追補しています。掲載数値は各取得時点の記録であり、現在の順位や最良記録を示すものではありません。</p><p>公式Verifierの判定、全入力の厳密計算、著者報告、解析モデルの推定を区別しています。12月30日取得版ではdfthcsosを公式Verifierで再実行し、invsqrtとDQIは同一ハッシュの公開レシートを照合しました。出典と再現条件は本文・付録を参照してください。</p></div></section>
